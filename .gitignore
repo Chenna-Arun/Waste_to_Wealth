@@ -141,19 +141,19 @@ ml-model/venv/
 ml-model/env/
 
 # ML Model specific
-ml-model/models/*.h5
-ml-model/models/*.pkl
-ml-model/models/*.joblib
-ml-model/models/*.pt
-ml-model/models/*.pth
-ml-model/models/*.onnx
-ml-model/data/raw/
-ml-model/data/processed/
-ml-model/checkpoints/
-ml-model/logs/
-ml-model/tensorboard/
-ml-model/wandb/
-ml-model/.wandb/
+# ml-model/models/*.h5
+# ml-model/models/*.pkl
+# ml-model/models/*.joblib
+# ml-model/models/*.pt
+# ml-model/models/*.pth
+# ml-model/models/*.onnx
+# ml-model/data/raw/
+# ml-model/data/processed/
+# ml-model/checkpoints/
+# ml-model/logs/
+# ml-model/tensorboard/
+# ml-model/wandb/
+# ml-model/.wandb/
 
 # Datasets (large files)
 *.csv
